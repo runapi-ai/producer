@@ -1,6 +1,6 @@
 {
   "name": "producer",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "RunAPI Producer skill for FUZZ exact-lyrics and instrumental music generation",
   "skills": [
     {
