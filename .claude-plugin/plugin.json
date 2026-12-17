@@ -3,8 +3,6 @@
   "version": "0.2.2",
   "description": "RunAPI Producer skill for FUZZ exact-lyrics and instrumental music generation",
   "skills": [
-    {
-      "path": "skills/producer/SKILL.md"
-    }
+    "./skills/producer"
   ]
 }
