@@ -1,7 +1,7 @@
 {
   "name": "producer",
-  "version": "0.2.2",
-  "description": "RunAPI Producer skill for FUZZ exact-lyrics and instrumental music generation",
+  "version": "0.2.3",
+  "description": "RunAPI Producer skill for historical task queries only; new generation requests return HTTP 410.",
   "skills": [
     {
       "path": "skills/producer/SKILL.md"

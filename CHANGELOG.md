@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.2.3](https://github.com/runapi-ai/producer/releases/tag/v0.2.3) - 2026-12-28
+
+### Changed
+- Remove generation instructions for all eight retired FUZZ models and retain historical task queries.
+  Migration: Do not submit new generation requests; all FUZZ models retired on 2026-12-14.
+
+
 ## [v0.2.2](https://github.com/runapi-ai/producer/releases/tag/v0.2.2) - 2026-08-12
 
 ### Changed
